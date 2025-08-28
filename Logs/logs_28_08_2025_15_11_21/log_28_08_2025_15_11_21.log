@@ -1,0 +1,9 @@
+2025-08-28 15:11:21,493 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\logs\logs_28_08_2025_15_11_21\log_28_08_2025_15_11_21.log ---
+2025-08-28 15:11:21,493 - base_test.py:[33] - [INFO] - --- Starting test: test_cart ---
+2025-08-28 15:11:21,622 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-08-28 15:11:21,633 - base_test.py:[33] - [INFO] - --- Starting test: test_logout ---
+2025-08-28 15:11:21,639 - base_test.py:[33] - [INFO] - --- Starting test: test_sauce_login ---
+2025-08-28 15:11:21,644 - base_test.py:[33] - [INFO] - --- Starting test: test_add_to_cart ---
+2025-08-28 15:11:21,656 - base_test.py:[33] - [INFO] - --- Starting test: test_logout ---
+2025-08-28 15:11:21,663 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-08-28 15:11:21,668 - conftest.py:[56] - [INFO] - --- Test run finished. ---

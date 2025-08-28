@@ -1,0 +1,22 @@
+2025-08-28 15:29:04,428 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_28_08_2025_15_29_04\log_28_08_2025_15_29_04.log ---
+2025-08-28 15:29:04,429 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-08-28 15:29:04,431 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-08-28 15:29:04,431 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-08-28 15:29:05,682 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-08-28 15:29:09,140 - base_page.py:[99] - [INFO] - Successfully navigated to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2025-08-28 15:29:09,737 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('xpath', "//input[@name='username']")
+2025-08-28 15:29:09,809 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('xpath', "//input[@name='password']")
+2025-08-28 15:29:09,885 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//button[@type='submit']")
+2025-08-28 15:29:09,887 - base_test.py:[61] - [INFO] - --- Finished test: test_login ---
+2025-08-28 15:29:12,371 - base_test.py:[33] - [INFO] - --- Starting test: test_logout ---
+2025-08-28 15:29:12,384 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-08-28 15:29:12,385 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-08-28 15:29:13,626 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-08-28 15:29:16,715 - base_page.py:[99] - [INFO] - Successfully navigated to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2025-08-28 15:29:17,299 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('xpath', "//input[@name='username']")
+2025-08-28 15:29:17,365 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('xpath', "//input[@name='password']")
+2025-08-28 15:29:18,988 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//button[@type='submit']")
+2025-08-28 15:29:19,719 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//span[@class='oxd-userdropdown-tab']")
+2025-08-28 15:29:21,118 - base_page.py:[36] - [INFO] - Successfully clicked element: ('link text', 'Logout')
+2025-08-28 15:29:21,120 - base_test.py:[61] - [INFO] - --- Finished test: test_logout ---
+2025-08-28 15:29:23,430 - conftest.py:[56] - [INFO] - --- Test run finished. ---

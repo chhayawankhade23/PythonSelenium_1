@@ -1,0 +1,8 @@
+2025-07-27 00:37:15,124 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_27_07_2025_00_37_15\log_27_07_2025_00_37_15.log ---
+2025-07-27 00:37:15,125 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-07-27 00:37:15,127 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-07-27 00:37:15,127 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-07-27 00:37:16,391 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-07-27 00:37:16,695 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.shoppersstack.com/user-signin
+2025-07-27 00:37:35,978 - base_test.py:[113] - [ERROR] - Test 'test_login' failed. Capturing Allure screenshot.
+2025-07-27 00:37:39,605 - conftest.py:[56] - [INFO] - --- Test run finished. ---

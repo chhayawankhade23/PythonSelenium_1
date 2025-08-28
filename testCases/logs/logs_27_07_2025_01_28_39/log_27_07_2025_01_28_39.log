@@ -1,0 +1,11 @@
+2025-07-27 01:28:39,732 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_27_07_2025_01_28_39\log_27_07_2025_01_28_39.log ---
+2025-07-27 01:28:39,732 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-07-27 01:28:39,736 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-07-27 01:28:39,737 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-07-27 01:28:41,066 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-07-27 01:28:49,124 - base_page.py:[99] - [INFO] - Successfully navigated to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2025-07-27 01:28:49,976 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('xpath', "//input[@name='username']")
+2025-07-27 01:28:50,122 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('xpath', "//input[@name='password']")
+2025-07-27 01:28:51,539 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//button[@type='submit']")
+2025-07-27 01:28:51,541 - base_test.py:[61] - [INFO] - --- Finished test: test_login ---
+2025-07-27 01:28:53,854 - conftest.py:[56] - [INFO] - --- Test run finished. ---

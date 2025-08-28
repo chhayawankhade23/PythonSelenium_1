@@ -1,0 +1,11 @@
+2025-07-04 12:49:16,607 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_04_07_2025_12_49_16\log_04_07_2025_12_49_16.log ---
+2025-07-04 12:49:16,608 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-07-04 12:49:16,630 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-07-04 12:49:16,630 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-07-04 12:49:19,521 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-07-04 12:49:19,836 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.shoppersstack.com/user-signin
+2025-07-04 12:49:40,379 - base_page.py:[54] - [ERROR] - Timeout: Element not visible for text entry: ('xpath', "//input[@id='Email']")
+2025-07-04 12:49:41,441 - base_test.py:[113] - [ERROR] - Test 'test_login' failed. Capturing Allure screenshot.
+2025-07-04 12:49:42,775 - base_test.py:[126] - [INFO] - Screenshot for Allure saved to: C:\Users\chhay\PycharmProjects\PythonSelenium_1\reports\screenshots\failed_test_login_20250704_124941.png
+2025-07-04 12:49:42,776 - base_test.py:[61] - [INFO] - --- Finished test: test_login ---
+2025-07-04 12:49:45,378 - conftest.py:[56] - [INFO] - --- Test run finished. ---

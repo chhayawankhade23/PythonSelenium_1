@@ -1,0 +1,10 @@
+2025-06-29 18:15:28,575 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_29_06_2025_18_15_28\log_29_06_2025_18_15_28.log ---
+2025-06-29 18:15:28,575 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-06-29 18:15:28,577 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-06-29 18:15:28,577 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-06-29 18:15:30,005 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-06-29 18:15:30,140 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.shoppersstack.com/user-signin
+2025-06-29 18:15:38,456 - base_test.py:[113] - [ERROR] - Test 'test_login' failed. Capturing Allure screenshot.
+2025-06-29 18:15:55,745 - base_test.py:[128] - [ERROR] - Failed to capture Allure screenshot: HTTPConnectionPool(host='localhost', port=57109): Max retries exceeded with url: /session/8fca6017b06ba78aada7140fe9ee107a/screenshot (Caused by NewConnectionError('<urllib3.connection.HTTPConnection object at 0x00000120D1A55E00>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it'))
+2025-06-29 18:15:55,746 - base_test.py:[61] - [INFO] - --- Finished test: test_login ---
+2025-06-29 18:16:12,044 - conftest.py:[56] - [INFO] - --- Test run finished. ---

@@ -1,0 +1,11 @@
+2025-06-29 18:22:01,092 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_29_06_2025_18_22_01\log_29_06_2025_18_22_01.log ---
+2025-06-29 18:22:01,092 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-06-29 18:22:01,094 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-06-29 18:22:01,094 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-06-29 18:22:02,277 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-06-29 18:22:02,471 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.shoppersstack.com/
+2025-06-29 18:22:22,188 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('xpath', "//input[@id='Email']")
+2025-06-29 18:22:23,310 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('xpath', "//input[@id='Password']")
+2025-06-29 18:22:24,367 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//button[@type='submit']")
+2025-06-29 18:22:25,378 - base_test.py:[61] - [INFO] - --- Finished test: test_login ---
+2025-06-29 18:22:27,653 - conftest.py:[56] - [INFO] - --- Test run finished. ---

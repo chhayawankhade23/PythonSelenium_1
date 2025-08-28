@@ -1,0 +1,9 @@
+2025-06-30 10:14:49,861 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_30_06_2025_10_14_49\log_30_06_2025_10_14_49.log ---
+2025-06-30 10:14:49,862 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-06-30 10:14:49,863 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-06-30 10:14:49,863 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-06-30 10:14:51,108 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-06-30 10:14:51,263 - base_test.py:[113] - [ERROR] - Test 'test_login' failed. Capturing Allure screenshot.
+2025-06-30 10:14:52,351 - base_test.py:[126] - [INFO] - Screenshot for Allure saved to: C:\Users\chhay\PycharmProjects\PythonSelenium_1\reports\screenshots\failed_test_login_20250630_101451.png
+2025-06-30 10:14:52,351 - base_test.py:[61] - [INFO] - --- Finished test: test_login ---
+2025-06-30 10:14:54,518 - conftest.py:[56] - [INFO] - --- Test run finished. ---

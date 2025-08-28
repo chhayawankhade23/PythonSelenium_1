@@ -1,0 +1,43 @@
+2025-07-27 11:33:21,891 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_27_07_2025_11_33_21\log_27_07_2025_11_33_21.log ---
+2025-07-27 11:33:21,891 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-07-27 11:33:21,908 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-07-27 11:33:21,908 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-07-27 11:33:24,769 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-07-27 11:33:25,301 - base_page.py:[101] - [ERROR] - Failed to navigate to https://dev.example.com. Error: Message: unknown error: net::ERR_NAME_NOT_RESOLVED
+  (Session info: chrome=138.0.7204.169)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff67c35e935+77845]
+	GetHandleVerifier [0x0x7ff67c35e990+77936]
+	(No symbol) [0x0x7ff67c119cda]
+	(No symbol) [0x0x7ff67c116a93]
+	(No symbol) [0x0x7ff67c107899]
+	(No symbol) [0x0x7ff67c109651]
+	(No symbol) [0x0x7ff67c107bb6]
+	(No symbol) [0x0x7ff67c107616]
+	(No symbol) [0x0x7ff67c1072da]
+	(No symbol) [0x0x7ff67c104eab]
+	(No symbol) [0x0x7ff67c10572c]
+	(No symbol) [0x0x7ff67c11dc8a]
+	(No symbol) [0x0x7ff67c1c18be]
+	(No symbol) [0x0x7ff67c1988ca]
+	(No symbol) [0x0x7ff67c1c0b07]
+	(No symbol) [0x0x7ff67c1986a3]
+	(No symbol) [0x0x7ff67c161791]
+	(No symbol) [0x0x7ff67c162523]
+	GetHandleVerifier [0x0x7ff67c63684d+3059501]
+	GetHandleVerifier [0x0x7ff67c630c0d+3035885]
+	GetHandleVerifier [0x0x7ff67c650400+3164896]
+	GetHandleVerifier [0x0x7ff67c378c3e+185118]
+	GetHandleVerifier [0x0x7ff67c38054f+216111]
+	GetHandleVerifier [0x0x7ff67c3672e4+113092]
+	GetHandleVerifier [0x0x7ff67c367499+113529]
+	GetHandleVerifier [0x0x7ff67c34e298+10616]
+	BaseThreadInitThunk [0x0x7ffdd3f3e8d7+23]
+	RtlUserThreadStart [0x0x7ffdd4c5c34c+44]
+
+2025-07-27 11:33:25,512 - base_test.py:[113] - [ERROR] - Test 'test_login' failed. Capturing Allure screenshot.
+2025-07-27 11:33:26,614 - base_test.py:[126] - [INFO] - Screenshot for Allure saved to: C:\Users\chhay\PycharmProjects\PythonSelenium_1\reports\screenshots\failed_test_login_20250727_113325.png
+2025-07-27 11:33:26,615 - base_test.py:[61] - [INFO] - --- Finished test: test_login ---
+2025-07-27 11:33:29,112 - base_test.py:[33] - [INFO] - --- Starting test: test_logout ---
+2025-07-27 11:33:29,161 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-07-27 11:33:29,162 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile

@@ -1,0 +1,74 @@
+2025-07-27 11:38:02,056 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_27_07_2025_11_38_02\log_27_07_2025_11_38_02.log ---
+2025-07-27 11:38:02,057 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-07-27 11:38:02,059 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-07-27 11:38:02,059 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-07-27 11:38:03,478 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-07-27 11:38:04,711 - base_page.py:[99] - [INFO] - Successfully navigated to: https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+2025-07-27 11:38:05,266 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('xpath', "//input[@name='username']")
+2025-07-27 11:38:05,318 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('xpath', "//input[@name='password']")
+2025-07-27 11:38:05,369 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//button[@type='submit']")
+2025-07-27 11:38:05,370 - base_test.py:[61] - [INFO] - --- Finished test: test_login ---
+2025-07-27 11:38:07,605 - base_test.py:[33] - [INFO] - --- Starting test: test_logout ---
+2025-07-27 11:38:07,607 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-07-27 11:38:07,608 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-07-27 11:38:08,899 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-07-27 11:38:26,856 - base_page.py:[101] - [ERROR] - Failed to navigate to https://opensource-demo.orangehrmlive.com/web/index.php/auth/login. Error: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=138.0.7204.169)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff67c35e935+77845]
+	GetHandleVerifier [0x0x7ff67c35e990+77936]
+	(No symbol) [0x0x7ff67c119cda]
+	(No symbol) [0x0x7ff67c106551]
+	(No symbol) [0x0x7ff67c1064bc]
+	(No symbol) [0x0x7ff67c104c4f]
+	(No symbol) [0x0x7ff67c10590f]
+	(No symbol) [0x0x7ff67c1164df]
+	(No symbol) [0x0x7ff67c107899]
+	(No symbol) [0x0x7ff67c109651]
+	(No symbol) [0x0x7ff67c107bb6]
+	(No symbol) [0x0x7ff67c107616]
+	(No symbol) [0x0x7ff67c1072da]
+	(No symbol) [0x0x7ff67c104eab]
+	(No symbol) [0x0x7ff67c10572c]
+	(No symbol) [0x0x7ff67c11dc8a]
+	(No symbol) [0x0x7ff67c1c18be]
+	(No symbol) [0x0x7ff67c1988ca]
+	(No symbol) [0x0x7ff67c1c0b07]
+	(No symbol) [0x0x7ff67c1986a3]
+	(No symbol) [0x0x7ff67c161791]
+	(No symbol) [0x0x7ff67c162523]
+	GetHandleVerifier [0x0x7ff67c63684d+3059501]
+	GetHandleVerifier [0x0x7ff67c630c0d+3035885]
+	GetHandleVerifier [0x0x7ff67c650400+3164896]
+	GetHandleVerifier [0x0x7ff67c378c3e+185118]
+	GetHandleVerifier [0x0x7ff67c38054f+216111]
+	GetHandleVerifier [0x0x7ff67c3672e4+113092]
+	GetHandleVerifier [0x0x7ff67c367499+113529]
+	GetHandleVerifier [0x0x7ff67c34e298+10616]
+	BaseThreadInitThunk [0x0x7ffdd3f3e8d7+23]
+	RtlUserThreadStart [0x0x7ffdd4c5c34c+44]
+
+2025-07-27 11:38:27,256 - base_test.py:[113] - [ERROR] - Test 'test_logout' failed. Capturing Allure screenshot.
+2025-07-27 11:38:28,274 - base_test.py:[128] - [ERROR] - Failed to capture Allure screenshot: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff67c35e935+77845]
+	GetHandleVerifier [0x0x7ff67c35e990+77936]
+	(No symbol) [0x0x7ff67c119b0c]
+	(No symbol) [0x0x7ff67c1608bf]
+	(No symbol) [0x0x7ff67c198792]
+	(No symbol) [0x0x7ff67c193293]
+	(No symbol) [0x0x7ff67c192359]
+	(No symbol) [0x0x7ff67c0e4b05]
+	GetHandleVerifier [0x0x7ff67c63684d+3059501]
+	GetHandleVerifier [0x0x7ff67c630c0d+3035885]
+	GetHandleVerifier [0x0x7ff67c650400+3164896]
+	GetHandleVerifier [0x0x7ff67c378c3e+185118]
+	GetHandleVerifier [0x0x7ff67c38054f+216111]
+	(No symbol) [0x0x7ff67c0e3b00]
+	GetHandleVerifier [0x0x7ff67c75bd98+4260984]
+	BaseThreadInitThunk [0x0x7ffdd3f3e8d7+23]
+	RtlUserThreadStart [0x0x7ffdd4c5c34c+44]
+
+2025-07-27 11:38:28,275 - base_test.py:[61] - [INFO] - --- Finished test: test_logout ---
+2025-07-27 11:38:30,311 - conftest.py:[56] - [INFO] - --- Test run finished. ---

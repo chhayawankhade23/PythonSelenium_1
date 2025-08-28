@@ -1,0 +1,14 @@
+2025-07-27 00:35:54,744 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_27_07_2025_00_35_54\log_27_07_2025_00_35_54.log ---
+2025-07-27 00:35:54,745 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-07-27 00:35:54,759 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-07-27 00:35:54,759 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-07-27 00:35:59,511 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-07-27 00:35:59,701 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.shoppersstack.com/user-signin
+2025-07-27 00:36:12,498 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('xpath', "//input[@id='Email']")
+2025-07-27 00:36:12,794 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('xpath', "//input[@id='Password']")
+2025-07-27 00:36:12,941 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//button[@type='submit']")
+2025-07-27 00:36:13,349 - base_page.py:[36] - [INFO] - Successfully clicked element: ('xpath', "//button[@class='MuiButtonBase-root MuiIconButton-root MuiIconButton-sizeSmall css-892d40']")
+2025-07-27 00:36:13,887 - base_test.py:[113] - [ERROR] - Test 'test_login' failed. Capturing Allure screenshot.
+2025-07-27 00:36:17,407 - base_test.py:[126] - [INFO] - Screenshot for Allure saved to: C:\Users\chhay\PycharmProjects\PythonSelenium_1\reports\screenshots\failed_test_login_20250727_003613.png
+2025-07-27 00:36:17,408 - base_test.py:[61] - [INFO] - --- Finished test: test_login ---
+2025-07-27 00:36:19,972 - conftest.py:[56] - [INFO] - --- Test run finished. ---

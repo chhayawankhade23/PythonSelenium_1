@@ -1,0 +1,29 @@
+2025-08-28 15:10:15,337 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_28_08_2025_15_10_15\log_28_08_2025_15_10_15.log ---
+2025-08-28 15:10:15,337 - base_test.py:[33] - [INFO] - --- Starting test: test_sauce_login ---
+2025-08-28 15:10:15,341 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-08-28 15:10:15,341 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-08-28 15:10:16,583 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-08-28 15:10:17,572 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.saucedemo.com/
+2025-08-28 15:10:17,790 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('id', 'user-name')
+2025-08-28 15:10:17,876 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('id', 'password')
+2025-08-28 15:10:17,994 - base_page.py:[36] - [INFO] - Successfully clicked element: ('id', 'login-button')
+2025-08-28 15:10:18,005 - base_test.py:[61] - [INFO] - --- Finished test: test_sauce_login ---
+2025-08-28 15:10:21,147 - base_test.py:[33] - [INFO] - --- Starting test: test_add_to_cart ---
+2025-08-28 15:10:21,153 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-08-28 15:10:21,154 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-08-28 15:10:22,361 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-08-28 15:10:22,942 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.saucedemo.com/
+2025-08-28 15:10:23,075 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('id', 'user-name')
+2025-08-28 15:10:23,191 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('id', 'password')
+2025-08-28 15:10:23,283 - base_page.py:[36] - [INFO] - Successfully clicked element: ('id', 'login-button')
+2025-08-28 15:10:23,418 - base_test.py:[61] - [INFO] - --- Finished test: test_add_to_cart ---
+2025-08-28 15:10:25,745 - base_test.py:[33] - [INFO] - --- Starting test: test_logout ---
+2025-08-28 15:10:25,752 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-08-28 15:10:25,753 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-08-28 15:10:27,057 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-08-28 15:10:27,313 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.saucedemo.com/
+2025-08-28 15:10:27,924 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('id', 'user-name')
+2025-08-28 15:10:28,031 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('id', 'password')
+2025-08-28 15:10:28,122 - base_page.py:[36] - [INFO] - Successfully clicked element: ('id', 'login-button')
+2025-08-28 15:10:28,825 - base_test.py:[61] - [INFO] - --- Finished test: test_logout ---
+2025-08-28 15:10:31,030 - conftest.py:[56] - [INFO] - --- Test run finished. ---

@@ -1,0 +1,16 @@
+[10012:30560:0821/073728.365:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:202] No machine level policy manager exists.
+[24088:30132:0821/073728.611:VERBOSE1:components\viz\service\main\viz_main_impl.cc:86] VizNullHypothesis is disabled (not a warning)
+[13636:16292:0821/073728.645:INFO:third_party\webrtc\rtc_base\cpu_info.cc:88] Available number of cores: 12
+[5024:2032:0821/073728.654:INFO:third_party\webrtc\rtc_base\cpu_info.cc:88] Available number of cores: 12
+[26504:19908:0821/073728.966:INFO:third_party\webrtc\rtc_base\cpu_info.cc:88] Available number of cores: 12
+[10012:16552:0821/073731.944:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[10012:16552:0821/073752.639:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[10012:16552:0821/073835.350:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[3264:21640:0821/073928.555:VERBOSE1:components\viz\service\main\viz_main_impl.cc:86] VizNullHypothesis is disabled (not a warning)
+[10012:16552:0821/074031.660:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[10012:16552:0821/074315.895:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[10012:16552:0821/074357.677:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+[10012:16552:0821/074358.916:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -331
+[10012:16552:0821/074505.376:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:483] ConnectionHandler failed with net error: -2
+[10012:16552:0821/083954.047:ERROR:google_apis\gcm\engine\connection_factory_impl.cc:434] Failed to connect to MCS endpoint with error -7
+[10012:16552:0821/083958.240:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT

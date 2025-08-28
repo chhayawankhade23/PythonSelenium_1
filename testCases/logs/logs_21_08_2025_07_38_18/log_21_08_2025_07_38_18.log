@@ -1,0 +1,5 @@
+2025-08-21 07:38:18,514 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_21_08_2025_07_38_18\log_21_08_2025_07_38_18.log ---
+2025-08-21 07:38:18,516 - base_test.py:[33] - [INFO] - --- Starting test: test_logout ---
+2025-08-21 07:38:18,518 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-08-21 07:38:18,518 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-08-21 07:38:22,616 - conftest.py:[56] - [INFO] - --- Test run finished. ---

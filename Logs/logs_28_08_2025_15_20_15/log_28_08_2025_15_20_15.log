@@ -1,0 +1,54 @@
+2025-08-28 15:20:15,001 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\logs\logs_28_08_2025_15_20_15\log_28_08_2025_15_20_15.log ---
+2025-08-28 15:20:15,001 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-08-28 15:20:15,003 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-08-28 15:20:15,003 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-08-28 15:20:16,208 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-08-28 15:20:16,875 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.saucedemo.com/
+2025-08-28 15:20:37,436 - base_page.py:[54] - [ERROR] - Timeout: Element not visible for text entry: ('xpath', "//input[@name='username']")
+2025-08-28 15:20:37,668 - base_test.py:[113] - [ERROR] - Test 'test_login' failed. Capturing Allure screenshot.
+2025-08-28 15:20:38,827 - base_test.py:[126] - [INFO] - Screenshot for Allure saved to: C:\Users\chhay\PycharmProjects\PythonSelenium_1\reports\screenshots\failed_test_login_20250828_152037.png
+2025-08-28 15:20:38,828 - base_test.py:[61] - [INFO] - --- Finished test: test_login ---
+2025-08-28 15:20:41,211 - base_test.py:[33] - [INFO] - --- Starting test: test_logout ---
+2025-08-28 15:20:41,220 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-08-28 15:20:41,221 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-08-28 15:20:42,418 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-08-28 15:20:42,851 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.saucedemo.com/
+2025-08-28 15:21:03,390 - base_page.py:[54] - [ERROR] - Timeout: Element not visible for text entry: ('xpath', "//input[@name='username']")
+2025-08-28 15:21:03,410 - base_test.py:[113] - [ERROR] - Test 'test_logout' failed. Capturing Allure screenshot.
+2025-08-28 15:21:04,529 - base_test.py:[126] - [INFO] - Screenshot for Allure saved to: C:\Users\chhay\PycharmProjects\PythonSelenium_1\reports\screenshots\failed_test_logout_20250828_152103.png
+2025-08-28 15:21:04,530 - base_test.py:[61] - [INFO] - --- Finished test: test_logout ---
+2025-08-28 15:21:08,379 - base_test.py:[33] - [INFO] - --- Starting test: test_sauce_login ---
+2025-08-28 15:21:08,385 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-08-28 15:21:08,385 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-08-28 15:21:09,638 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-08-28 15:21:10,225 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.saucedemo.com/
+2025-08-28 15:21:10,370 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('id', 'user-name')
+2025-08-28 15:21:10,442 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('id', 'password')
+2025-08-28 15:21:10,551 - base_page.py:[36] - [INFO] - Successfully clicked element: ('id', 'login-button')
+2025-08-28 15:21:10,563 - base_test.py:[61] - [INFO] - --- Finished test: test_sauce_login ---
+2025-08-28 15:21:12,826 - base_test.py:[33] - [INFO] - --- Starting test: test_add_to_cart ---
+2025-08-28 15:21:12,830 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-08-28 15:21:12,830 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-08-28 15:21:14,025 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-08-28 15:21:14,766 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.saucedemo.com/
+2025-08-28 15:21:14,911 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('id', 'user-name')
+2025-08-28 15:21:15,003 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('id', 'password')
+2025-08-28 15:21:15,098 - base_page.py:[36] - [INFO] - Successfully clicked element: ('id', 'login-button')
+2025-08-28 15:21:15,274 - base_test.py:[61] - [INFO] - --- Finished test: test_add_to_cart ---
+2025-08-28 15:21:17,533 - base_test.py:[33] - [INFO] - --- Starting test: test_logout ---
+2025-08-28 15:21:17,539 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-08-28 15:21:17,539 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-08-28 15:21:18,749 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-08-28 15:21:19,216 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.saucedemo.com/
+2025-08-28 15:21:19,355 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('id', 'user-name')
+2025-08-28 15:21:19,441 - base_page.py:[52] - [INFO] - Successfully entered text into element: ('id', 'password')
+2025-08-28 15:21:19,565 - base_page.py:[36] - [INFO] - Successfully clicked element: ('id', 'login-button')
+2025-08-28 15:21:20,299 - base_test.py:[61] - [INFO] - --- Finished test: test_logout ---
+2025-08-28 15:21:22,481 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-08-28 15:21:22,487 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-08-28 15:21:22,487 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-08-28 15:21:23,858 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-08-28 15:21:24,006 - base_test.py:[113] - [ERROR] - Test 'test_login' failed. Capturing Allure screenshot.
+2025-08-28 15:21:25,120 - base_test.py:[126] - [INFO] - Screenshot for Allure saved to: C:\Users\chhay\PycharmProjects\PythonSelenium_1\reports\screenshots\failed_test_login_20250828_152124.png
+2025-08-28 15:21:25,120 - base_test.py:[61] - [INFO] - --- Finished test: test_login ---
+2025-08-28 15:21:27,322 - conftest.py:[56] - [INFO] - --- Test run finished. ---

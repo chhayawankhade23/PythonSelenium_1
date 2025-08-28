@@ -1,0 +1,29 @@
+2025-06-29 17:37:05,495 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_29_06_2025_17_37_05\log_29_06_2025_17_37_05.log ---
+2025-06-29 17:37:05,495 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-06-29 17:37:05,497 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-06-29 17:37:05,497 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-06-29 17:37:06,766 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-06-29 17:37:06,987 - base_page.py:[99] - [INFO] - Successfully navigated to: https://www.shoppersstack.com/user-signin
+2025-06-29 17:37:17,388 - base_test.py:[113] - [ERROR] - Test 'test_login' failed. Capturing Allure screenshot.
+2025-06-29 17:37:18,391 - base_test.py:[128] - [ERROR] - Failed to capture Allure screenshot: Message: invalid session id
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6bc966f65+76917]
+	GetHandleVerifier [0x0x7ff6bc966fc0+77008]
+	(No symbol) [0x0x7ff6bc719c1c]
+	(No symbol) [0x0x7ff6bc76055f]
+	(No symbol) [0x0x7ff6bc798332]
+	(No symbol) [0x0x7ff6bc792e53]
+	(No symbol) [0x0x7ff6bc791f19]
+	(No symbol) [0x0x7ff6bc6e4b05]
+	GetHandleVerifier [0x0x7ff6bcc3d29d+3051437]
+	GetHandleVerifier [0x0x7ff6bcc378f3+3028483]
+	GetHandleVerifier [0x0x7ff6bcc5588d+3151261]
+	GetHandleVerifier [0x0x7ff6bc98182e+185662]
+	GetHandleVerifier [0x0x7ff6bc9896ef+218111]
+	(No symbol) [0x0x7ff6bc6e3b00]
+	GetHandleVerifier [0x0x7ff6bcd55f08+4201496]
+	BaseThreadInitThunk [0x0x7fffee26e8d7+23]
+	RtlUserThreadStart [0x0x7fffef95c34c+44]
+
+2025-06-29 17:37:18,391 - base_test.py:[61] - [INFO] - --- Finished test: test_login ---
+2025-06-29 17:37:20,949 - conftest.py:[56] - [INFO] - --- Test run finished. ---

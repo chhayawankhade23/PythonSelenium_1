@@ -1,0 +1,7 @@
+2025-07-23 12:29:10,763 - conftest.py:[54] - [INFO] - --- Test run started. Logging to C:\Users\chhay\PycharmProjects\PythonSelenium_1\testCases\logs\logs_23_07_2025_12_29_10\log_23_07_2025_12_29_10.log ---
+2025-07-23 12:29:10,763 - base_test.py:[33] - [INFO] - --- Starting test: test_login ---
+2025-07-23 12:29:10,765 - base_test.py:[69] - [INFO] - Setting up 'chrome' browser (Headless: False)
+2025-07-23 12:29:10,766 - base_test.py:[85] - [INFO] - Using dedicated Chrome profile: C:\Users\chhay\PycharmProjects\PythonSelenium_1\automation_chrome_profile
+2025-07-23 12:29:12,021 - base_test.py:[107] - [INFO] - Chrome WebDriver initialized with dedicated profile and popup suppression.
+2025-07-23 12:29:12,190 - base_page.py:[99] - [INFO] - Successfully navigated to: https://dev.example.comuser-signin
+2025-07-23 12:29:29,646 - conftest.py:[56] - [INFO] - --- Test run finished. ---
